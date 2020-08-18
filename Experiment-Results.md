@@ -12,6 +12,8 @@
 | tkb_lstm_boe_md20_ms20_bc8_tr10 | BPE | LSTM | BOE | 20 | 20 | 32 | 10 | 0.8338 |
 | tkm_lstm_lstm_md20_ms20_bc8_tr10 | Morpheme | LSTM | LSTM | 20 | 20 | 32 | 10 | 0.9236 |
 | tkb_lstm_lstm_md20_ms20_bc8_tr10 | BPE | LSTM | LSTM | 20 | 20 | 32 | 10 | 0.9153 |
+| tkm_bilstm_boe_md20_ms20_bc8_tr10 | Morpheme | BiLSTM | BOE | 20 | 20 | 32 | 10 | 0.8452 |
+| tkb_bilstm_boe_md20_ms20_bc8_tr10 | BPE | BiLSTM | BOE | 20 | 20 | 32 | 10 | 0.84 |
 | tkm_bilstm_lstm_md20_ms20_bc8_tr10 | Morpheme | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9254 |
 | tkb_bilstm_lstm_md20_ms20_bc8_tr10 | BPE | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9204 |
 
@@ -26,5 +28,7 @@
 | tkb_lstm_boe_md20_ms20_bc8_tr10 | 5 | 0.8338 |  | 0.4371 | 0.1897 | 512 | 0.2699 | 32 | 512 | 0.3545 | 300 |
 | tkm_lstm_lstm_md20_ms20_bc8_tr10 | 2 | 0.9236 | 512 | 0.0404 | 0.3431 | 256 | 0.4475 | 32 | 256 | 0.0723 | 150 |
 | tkb_lstm_lstm_md20_ms20_bc8_tr10 | 5 | 0.9153 | 512 | 0.0141 | 0.1804 | 256 | 0.1408 | 32 | 256 | 0.0611 | 150 |
+| tkm_bilstm_boe_md20_ms20_bc8_tr10 | 2 | 0.8452 |  | 0.0495 | 0.3448 | 512 | 0.2990 | 64 | 256 | 0.1201 | 300 |
+| tkb_bilstm_boe_md20_ms20_bc8_tr10 | 3 | 0.84 |  | 0.2192 | 0.4740 | 256 | 0.3483 | 64 | 512 | 0.4905 | 150 |
 | tkm_bilstm_lstm_md20_ms20_bc8_tr10 | 5 | 0.9254 | 256 | 0.2268 | 0.4761 | 256 | 0.4840 | 64 | 512 | 0.0802 | 150 |
 | tkb_bilstm_lstm_md20_ms20_bc8_tr10 | 4 | 0.9204 | 256 | 0.2647 | 0.1839 | 512 | 0.3509 | 64 | 256 | 0.1851 | 300 |
