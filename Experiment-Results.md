@@ -4,19 +4,19 @@
 
 | Experiments Name | Tokenize | Sent. Encoding | Dialg. Encoding | Max Sent. Length | Max Dialg. Length | Batch Size | Trials | VAl. Accuracy |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| tkm_boe_boe_md20_ms20_bc8_tr10 | Morpheme | BOE | BOE | 20 | 20 | 32 | 10 |  |
-| tkb_boe_boe_md20_ms20_bc8_tr10 | BPE | BOE | BOE | 20 | 20 | 32 | 10 |  |
+| tkm_boe_boe_md20_ms20_bc8_tr10 | Morpheme | BOE | BOE | 20 | 20 | 32 | 10 | 0.8356 |
+| tkb_boe_boe_md20_ms20_bc8_tr10 | BPE | BOE | BOE | 20 | 20 | 32 | 10 | 0.8226 |
 | tkm_boe_lstm_md20_ms20_bc8_tr10 | Morpheme | BOE | LSTM | 20 | 20 | 32 | 10 |  |
 | tkb_boe_lstm_md20_ms20_bc8_tr10 | BPE | BOE | LSTM | 20 | 20 | 32 | 10 |  |
-| tkm_bilstm_lstm_md20_ms20_bc8_tr10 | Morpheme | BiLSTM | LSTM | 20 | 20 | 32 | 10 |  |
-| tkb_bilstm_lstm_md20_ms20_bc8_tr10 | BPE | BiLSTM | LSTM | 20 | 20 | 32 | 10 |  |
+| tkm_bilstm_lstm_md20_ms20_bc8_tr10 | Morpheme | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9254 |
+| tkb_bilstm_lstm_md20_ms20_bc8_tr10 | BPE | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9204 |
 
 | Experiments Name | Best Trial | VAl. Accuracy | dialogue_encoder_hidden_dim | dialogue_encoder_output_dropout | discriminator_dropout | discriminator_hidden_dim | embedding_dropout | is_buyer_embedding_dim | sentence_encoder_hidden_dim | sentence_encoder_output_dropout | token_embedding_dim |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Sub-Optimal |  |  | 256 | 0.15 | 0.1 | 256 | 0.3 | 32 | 256 | 0.3 | 150 |
 | tkm_boe_boe_md20_ms20_bc8_tr10 | 9 | 0.8356 |  | 0.4775 | 0.1982 | 256 | 0.3151 | 32 |  | 0.2537 | 300 |
 | tkb_boe_boe_md20_ms20_bc8_tr10 | 6 | 0.8226 |  | 0.0863 | 0.1801 | 512 | 0.3481 | 32 |  | 0.1369 | 300 |
-| tkm_boe_lstm_md20_ms20_bc8_tr10 | 6 | 0.9248 | 256 | 0.1697 | 0.3926 | 256 | 0.0492 | 64 | 512 | 0.0446 | 300 |
-| tkb_boe_lstm_md20_ms20_bc8_tr10 | 1 | 0.9170 | 512 | 0.1290 | 0.3708 | 256 | 0.0119 | 64 | 512 | 0.1543 | 150 |
+| tkm_boe_lstm_md20_ms20_bc8_tr10 | 5 | 0.9162 | 512 | 0.0303 | 0.4412 | 512 | 0.1826 | 32 |  | 0.4483 | 150 |
+| tkb_boe_lstm_md20_ms20_bc8_tr10 | 9 | 0.9085 | 256 | 0.1205 | 0.4422 | 256 | 0.4221 | 64 |  | 0.4855 | 150 |
 | tkm_bilstm_lstm_md20_ms20_bc8_tr10 | 5 | 0.9254 | 256 | 0.2268 | 0.4761 | 256 | 0.4840 | 64 | 512 | 0.0802 | 150 |
 | tkb_bilstm_lstm_md20_ms20_bc8_tr10 | 4 | 0.9204 | 256 | 0.2647 | 0.1839 | 512 | 0.3509 | 64 | 256 | 0.1851 | 300 |
