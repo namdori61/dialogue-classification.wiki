@@ -10,8 +10,8 @@
 | tkb_boe_lstm_md20_ms20_bc8_tr10 | BPE | BOE | LSTM | 20 | 20 | 32 | 10 | 0.9085 |
 | tkm_lstm_boe_md20_ms20_bc8_tr10 | Morpheme | LSTM | BOE | 20 | 20 | 32 | 10 | 0.8450 |
 | tkb_lstm_boe_md20_ms20_bc8_tr10 | BPE | LSTM | BOE | 20 | 20 | 32 | 10 | 0.8338 |
-| tkm_lstm_lstm_md20_ms20_bc8_tr10 | Morpheme | LSTM | LSTM | 20 | 20 | 32 | 10 |  |
-| tkb_lstm_lstm_md20_ms20_bc8_tr10 | BPE | LSTM | LSTM | 20 | 20 | 32 | 10 |  |
+| tkm_lstm_lstm_md20_ms20_bc8_tr10 | Morpheme | LSTM | LSTM | 20 | 20 | 32 | 10 | 0.9236 |
+| tkb_lstm_lstm_md20_ms20_bc8_tr10 | BPE | LSTM | LSTM | 20 | 20 | 32 | 10 | 0.9153 |
 | tkm_bilstm_lstm_md20_ms20_bc8_tr10 | Morpheme | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9254 |
 | tkb_bilstm_lstm_md20_ms20_bc8_tr10 | BPE | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9204 |
 
