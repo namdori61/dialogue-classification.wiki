@@ -3,7 +3,7 @@
 ## Token model
 
 | Experiments Name | Tokenize | Sent. Encoding | Dialg. Encoding | Max Sent. Length | Max Dialg. Length | Batch Size | Trials | VAl. Accuracy |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | tkm_boe_boe_md20_ms20_bc8_tr10 | Morpheme | BOE | BOE | 20 | 20 | 32 | 10 |  |
 | tkb_boe_boe_md20_ms20_bc8_tr10 | BPE | BOE | BOE | 20 | 20 | 32 | 10 |  |
 | tkm_boe_lstm_md20_ms20_bc8_tr10 | Morpheme | BOE | LSTM | 20 | 20 | 32 | 10 |  |
