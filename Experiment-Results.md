@@ -2,20 +2,20 @@
 
 ## Token model
 
-| Experiments Name | Tokenize | Sent. Encoding | Dialg. Encoding | Max Sent. Length | Max Dialg. Length | Batch Size | Trials | VAl. Accuracy |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| tkm_boe_boe_md20_ms20_bc8_tr10 | Morpheme | BOE | BOE | 20 | 20 | 32 | 10 | 0.8356 |
-| tkb_boe_boe_md20_ms20_bc8_tr10 | BPE | BOE | BOE | 20 | 20 | 32 | 10 | 0.8226 |
-| tkm_boe_lstm_md20_ms20_bc8_tr10 | Morpheme | BOE | LSTM | 20 | 20 | 32 | 10 | 0.9162 |
-| tkb_boe_lstm_md20_ms20_bc8_tr10 | BPE | BOE | LSTM | 20 | 20 | 32 | 10 | 0.9085 |
-| tkm_lstm_boe_md20_ms20_bc8_tr10 | Morpheme | LSTM | BOE | 20 | 20 | 32 | 10 | 0.8450 |
-| tkb_lstm_boe_md20_ms20_bc8_tr10 | BPE | LSTM | BOE | 20 | 20 | 32 | 10 | 0.8338 |
-| tkm_lstm_lstm_md20_ms20_bc8_tr10 | Morpheme | LSTM | LSTM | 20 | 20 | 32 | 10 | 0.9236 |
-| tkb_lstm_lstm_md20_ms20_bc8_tr10 | BPE | LSTM | LSTM | 20 | 20 | 32 | 10 | 0.9153 |
-| tkm_bilstm_boe_md20_ms20_bc8_tr10 | Morpheme | BiLSTM | BOE | 20 | 20 | 32 | 10 | 0.8452 |
-| tkb_bilstm_boe_md20_ms20_bc8_tr10 | BPE | BiLSTM | BOE | 20 | 20 | 32 | 10 | 0.84 |
-| tkm_bilstm_lstm_md20_ms20_bc8_tr10 | Morpheme | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9254 |
-| tkb_bilstm_lstm_md20_ms20_bc8_tr10 | BPE | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9204 |
+| Experiments Name | Tokenize | Sent. Encoding | Dialg. Encoding | Max Sent. Length | Max Dialg. Length | Batch Size | Trials | Val. Accuracy | Testset | Test Accuray | Test F1|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| tkm_boe_boe_md20_ms20_bc8_tr10 | Morpheme | BOE | BOE | 20 | 20 | 32 | 10 | 0.8356 | Balance | 0.8368 | 0.8419 |
+| tkb_boe_boe_md20_ms20_bc8_tr10 | BPE | BOE | BOE | 20 | 20 | 32 | 10 | 0.8226 | Balance | 0.8152 | 0.8208 |
+| tkm_boe_lstm_md20_ms20_bc8_tr10 | Morpheme | BOE | LSTM | 20 | 20 | 32 | 10 | 0.9162 | Balance | 0.9176 | 0.9169 |
+| tkb_boe_lstm_md20_ms20_bc8_tr10 | BPE | BOE | LSTM | 20 | 20 | 32 | 10 | 0.9085 | Balance | 0.9076 | 0.9080 |
+| tkm_lstm_boe_md20_ms20_bc8_tr10 | Morpheme | LSTM | BOE | 20 | 20 | 32 | 10 | 0.8450 | Balance | 0.8429 | 0.8399 |
+| tkb_lstm_boe_md20_ms20_bc8_tr10 | BPE | LSTM | BOE | 20 | 20 | 32 | 10 | 0.8338 | Balance | 0.8251 | 0.8289 |
+| tkm_lstm_lstm_md20_ms20_bc8_tr10 | Morpheme | LSTM | LSTM | 20 | 20 | 32 | 10 | 0.9236 | Balance | 0.9240 | 0.9234 |
+| tkb_lstm_lstm_md20_ms20_bc8_tr10 | BPE | LSTM | LSTM | 20 | 20 | 32 | 10 | 0.9153 | Balance | 0.9095 | 0.9087 |
+| tkm_bilstm_boe_md20_ms20_bc8_tr10 | Morpheme | BiLSTM | BOE | 20 | 20 | 32 | 10 | 0.8452 | Balance | 0.8557 | 0.8563 |
+| tkb_bilstm_boe_md20_ms20_bc8_tr10 | BPE | BiLSTM | BOE | 20 | 20 | 32 | 10 | 0.84 | Balance | 0.8389 | 0.8407 |
+| tkm_bilstm_lstm_md20_ms20_bc8_tr10 | Morpheme | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9254 | Balance | 0.9303 | 0.9295 |
+| tkb_bilstm_lstm_md20_ms20_bc8_tr10 | BPE | BiLSTM | LSTM | 20 | 20 | 32 | 10 | 0.9204 | Balance | 0.9211 | 0.9185 |
 
 | Experiments Name | Best Trial | VAl. Accuracy | dialogue_encoder_hidden_dim | dialogue_encoder_output_dropout | discriminator_dropout | discriminator_hidden_dim | embedding_dropout | is_buyer_embedding_dim | sentence_encoder_hidden_dim | sentence_encoder_output_dropout | token_embedding_dim |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
