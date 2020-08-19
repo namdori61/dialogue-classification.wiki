@@ -32,3 +32,18 @@
 | tkb_bilstm_boe_md20_ms20_bc8_tr10 | 3 | 0.84 |  | 0.2192 | 0.4740 | 256 | 0.3483 | 64 | 512 | 0.4905 | 150 |
 | stn_tkm_bilstm_lstm_md20_ms20_bc8_tr10 | 5 | 0.9254 | 256 | 0.2268 | 0.4761 | 256 | 0.4840 | 64 | 512 | 0.0802 | 150 |
 | stn_tkb_bilstm_lstm_md20_ms20_bc8_tr10 | 4 | 0.9204 | 256 | 0.2647 | 0.1839 | 512 | 0.3509 | 64 | 256 | 0.1851 | 300 |
+
+| Experiments Name | Testset | Test Accuray | Test Precision | Test Recall | Test F1|
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| stn_tkm_boe_boe_md20_ms20_bc8_tr10 | Imbalance | 0.8047 | 0.0072 | 0.7722 | 0.0142 |
+| stn_tkb_boe_boe_md20_ms20_bc8_tr10 | Imbalance | 0.7948 | 0.0069 | 0.7811 | 0.0137 |
+| tkm_boe_lstm_md20_ms20_bc8_tr10 | Imbalance | 0.9391 | 0.0240 | 0.8136 | 0.0466 |
+| tkb_boe_lstm_md20_ms20_bc8_tr10 | Imbalance | 0.9197 | 0.0186 | 0.8314 | 0.0365 |
+| tkm_lstm_boe_md20_ms20_bc8_tr10 | Imbalance | 0.8627 | 0.0094 | 0.7071 | 0.0185 |
+| tkb_lstm_boe_md20_ms20_bc8_tr10 | Imbalance | 0.8157 | 0.0073 | 0.7367 | 0.0144 |
+| tkm_lstm_lstm_md20_ms20_bc8_tr10 | Imbalance | 0.9422 | 0.0252 | 0.8136 | 0.0489 |
+| tkb_lstm_lstm_md20_ms20_bc8_tr10 | Imbalance | 0.9329 | 0.0211 | 0.7870 | 0.0411 |
+| tkm_bilstm_boe_md20_ms20_bc8_tr10 | Imbalance | 0.8549 | 0.0097 | 0.7781 | 0.0192 |
+| tkb_bilstm_boe_md20_ms20_bc8_tr10 | Imbalance | 0.8469 | 0.0089 | 0.7544 | 0.0177 |
+| stn_tkm_bilstm_lstm_md20_ms20_bc8_tr10 | Imbalance | 0.9431 | 0.0262 | 0.8343 | 0.0509 |
+| stn_tkb_bilstm_lstm_md20_ms20_bc8_tr10 | Imbalance | 0.9627 | 0.0375 | 0.7870 | 0.0717 |
