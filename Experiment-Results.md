@@ -42,6 +42,7 @@
 
 모델 별 HPO 결과는 별도로 활용하지 않으므로 제외.
 
+### Test dataset performance
 | Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkm_boe_boe_md20_ms20_bc64_tr5 (03) | Imbalance (04.01) | 0.4286 | 0.2950 | 0.3495 | 0.8510 |
@@ -56,6 +57,23 @@
 | 03_tkb_bilstm_boe_md20_ms20_bc64_tr5 (03) | Imbalance (04.01) | 0.4402 | 0.4079 | 0.4234 | 0.8496 |
 | 03_tkm_bilstm_lstm_md20_ms20_bc64_tr5 (03) | Imbalance (04.01) | 0.8164 | 0.5852 | 0.6817 | 0.9361 |
 | 03_tkb_bilstm_lstm_md20_ms20_bc64_tr5 ((03) | Imbalance (04.01) | 0.7178 | 0.5990 | 0.6531 | 0.9350 |
+
+### Test dataset performance (check data drift)
+| Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 03_tkm_boe_boe_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.0461 | 0.3580 | 0.0817 | 0.8904 |
+| 03_tkb_boe_boe_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.0513 | 0.3402 | 0.0892 | 0.8793 |
+| 03_tkm_boe_lstm_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.1796 | 0.6627 | 0.2826 | 0.9582 |
+| 03_tkb_boe_lstm_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.1484 | 0.6686 | 0.2429 | 0.9569 |
+| 03_tkm_lstm_boe_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.0770 | 0.4112 | 0.1297 | 0.8972 |
+| 03_tkb_lstm_boe_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.0470 | 0.4053 | 0.0843 | 0.8801 |
+| 03_tkm_lstm_lstm_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.1704 | 0.7219 | 0.2757 | 0.9643 |
+| 03_tkb_lstm_lstm_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.1543 | 0.7041 | 0.2532 | 0.9591 |
+| 03_tkm_bilstm_boe_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.0478 | 0.4763 | 0.0869 | 0.9048 |
+| 03_tkb_bilstm_boe_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.0483 | 0.4675 | 0.0876 | 0.8921 |
+| 03_tkm_bilstm_lstm_md20_ms20_bc64_tr5 (03) | Imbalance (06.01) | 0.2164 | 0.6864 | 0.3291 | 0.9622 |
+| 03_tkb_bilstm_lstm_md20_ms20_bc64_tr5 ((03) | Imbalance (06.01) | 0.1423 | 0.7012 | 0.2365 | 0.9603 |
+
 
 ### Balance(1:1) dataset (Approach 1)
 
