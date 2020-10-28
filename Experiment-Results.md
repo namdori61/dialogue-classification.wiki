@@ -124,19 +124,23 @@
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkj_cnn_md20_ms20_bc64_tr2 (03) | Imbalance (06.01) | 0.0597 | 0.5651 | 0.1080 | 0.9007 |
 
-## Token Transformer model (n_head 4, n_layer 6)
+## Token Transformer model (n_head 8, n_layer 8)
 ### Imbalance(1:9) dataset (Approach 2)
+03_tkm_tf_bc64_lr2e-5_wm10000_tr5(n_head 8, n_layer 10), 03_tkb_tf_bc64_lr2e-5_wm10000_tr10(n_head 8, n_layer 8)
 
 | Best Trial | Experiments Name | Tokenize | Dialg. Encoding | Max Length | Batch Size | Trials | Val. Loss | Testset | Test PR | Test RC | Test F1 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 4 | 03_tkm_tf_bc32_lr2e-5_wm10000_tr5 | Morpheme | Transformer | 512 | 32 | 5 | 0.118 | Imbalance(1:9) | 0.9023 | 0.7732 | 0.8328 |
+| 7 | 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 (03) | Morpheme | Transformer | 512 | 64 | 5 | 0.1021 | Imbalance(1:9) | 0.9239 | 0.7692 | 0.8395 |
+| 8 | 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 (03) | BPE | Transformer | 512 | 64 | 5 | 0.1156 | Imbalance(1:9) | 0.8845 | 0.7354 | 0.8031 |
 
 ### Test dataset performance
 | Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 03_tkm_tf_bc32_lr2e-5_wm10000_tr5 (03) | Imbalance (04.01) | 0.7696 | 0.4903 | 0.5990 | 0.9134 |
+| 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 (03) | Imbalance (04.01) |  |  |  |  |
+| 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 (03) | Imbalance (04.01) |  |  |  |  |
 
 ### Test dataset performance (check data drift)
 | Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 03_tkm_tf_bc32_lr2e-5_wm10000_tr5 (03) | Imbalance (06.01) | 0.1857 | 0.6065 | 0.2843 | 0.9467 |
+| 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 (03) | Imbalance (06.01) |  |  |  |  |
+| 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 (03) | Imbalance (06.01) |  |  |  |  |
