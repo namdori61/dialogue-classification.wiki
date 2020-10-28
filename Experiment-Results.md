@@ -136,11 +136,11 @@
 ### Test dataset performance
 | Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 (03) | Imbalance (04.01) |  |  |  |  |
-| 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 (03) | Imbalance (04.01) |  |  |  |  |
+| 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 (03) | Imbalance (04.01) | 0.7881 | 0.4765 | 0.5939 | 0.9096 |
+| 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 (03) | Imbalance (04.01) | 0.7056 | 0.4564 | 0.5542 | 0.8883 |
 
 ### Test dataset performance (check data drift)
 | Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 (03) | Imbalance (06.01) |  |  |  |  |
-| 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 (03) | Imbalance (06.01) |  |  |  |  |
+| 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 (03) | Imbalance (06.01) | 0.1994 | 0.5947 | 0.2987 | 0.9431 |
+| 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 (03) | Imbalance (06.01) | 0.1485 | 0.5740 | 0.2360 | 0.9301 |
