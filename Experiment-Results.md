@@ -148,7 +148,7 @@
 ## BERT model
 ### Imbalance(1:9) dataset (Approach 2)
 | Experiments Name | Tokenize | Dialg. Encoding | Max Length | Batch Size | Testset | Test PR | Test RC | Test F1 |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | BERT | BERT | 512 | 16 | Imbalance(1:9) | 0.8515 | 0.8202 | 0.8356 |
 
 ### Test dataset performance
