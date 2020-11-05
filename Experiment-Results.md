@@ -144,3 +144,19 @@
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 (03) | Imbalance (06.01) | 0.1994 | 0.5947 | 0.2987 | 0.9431 |
 | 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 (03) | Imbalance (06.01) | 0.1485 | 0.5740 | 0.2360 | 0.9301 |
+
+## BERT model
+### Imbalance(1:9) dataset (Approach 2)
+| Experiments Name | Tokenize | Dialg. Encoding | Max Length | Batch Size | Testset | Test PR | Test RC | Test F1 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | BERT | BERT | 512 | 16 | Imbalance(1:9) | 0.8515 | 0.8202 | 0.8356 |
+
+### Test dataset performance
+| Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | Imbalance (04.01) | 0.6915 | 0.5602 | 0.6190 | 0.7766 |
+
+### Test dataset performance (check data drift)
+| Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | Imbalance (06.01) | 0.1286 | 0.6775 | 0.2161 | 0.8346 |
