@@ -19,6 +19,17 @@
 - 결과:
 - 원인 분석:
 
+# Check data drift
+| Experiments Name | Tokenize | Sent. Encoding | Dialg. Encoding | 04.01(1d) PR/RC | 04.07(7d) PR/RC | 04.14(14d) PR/RC | 04.30(30d) PR/RC | 06.01(60d) PR/RC |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 03_tkm_bilstm_lstm_md20_ms20_bc64_tr5 | Morpheme | BiLSTM | LSTM | 0.8164 / 0.5852 | 0.8208 / 0.5792 | 0.7922 / 0.6082 | 0.1414 / 0.3889 | 0.2164 / 0.6864 |
+| 03_tkb_bilstm_lstm_md20_ms20_bc64_tr5 | BPE | BiLSTM | LSTM | 0.7178 / 0.5990 | 0.7375 / 0.6193 | 0.7014 / 0.6210 | 0.0971 / 0.4167 | 0.1423 / 0.7012 |
+| 03_tkj_cnn_md20_ms20_bc64_tr2 | Jamo |  | CNN | 0.4366 / 0.4266 | 0.4501 / 0.4377 | 0.4439 / 0.4592 | 0.0209 / 0.2222 | 0.0597 / 0.5651 |
+| 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 | Morpheme |  | Transformer | 0.7881 / 0.4765 |  |  |  | 0.1994 / 0.5947 |
+| 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 | BPE |  | Transformer | 0.7056 / 0.4564 |  |  |  | 0.1485 / 0.5740 |
+| 03_tkm_mbert_bc16_lr2e-5_wm10000 | BERT |  | BERT | 0.6915 / 0.5602 |  |  |  | 0.1286 / 0.6775 |
+
+
 # Results & HPO(Hyperparameter Optimization)
 
 ## Token model
