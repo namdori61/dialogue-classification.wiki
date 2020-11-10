@@ -27,7 +27,8 @@
 | 03_tkj_cnn_md20_ms20_bc64_tr2 | Jamo |  | CNN | 0.4366 / 0.4266 | 0.4501 / 0.4377 | 0.4439 / 0.4592 | 0.0209 / 0.2222 | 0.0597 / 0.5651 |
 | 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 | Morpheme |  | Transformer | 0.7881 / 0.4765 |  |  |  | 0.1994 / 0.5947 |
 | 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 | BPE |  | Transformer | 0.7056 / 0.4564 |  |  |  | 0.1485 / 0.5740 |
-| 03_tkm_mbert_bc16_lr2e-5_wm10000 | BERT |  | BERT | 0.6915 / 0.5602 |  |  |  | 0.1286 / 0.6775 |
+| 03_tkm_mbert_bc16_lr2e-5_wm10000 | mBERT |  | mBERT | 0.6915 / 0.5602 | 0.6991 / 0.5629 | 0.6815 / 0.5978 | 0.0654 / 0.3472 | 0.1286 / 0.6775 |
+| 03_tkm_kobert_bc16_lr2e-5_wm10000 | KoBERT |  | KoBERT |  |  |  |  |  |
 
 
 # Results & HPO(Hyperparameter Optimization)
@@ -161,13 +162,17 @@
 | Experiments Name | Tokenize | Dialg. Encoding | Max Length | Batch Size | Testset | Test PR | Test RC | Test F1 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | BERT | BERT | 512 | 16 | Imbalance(1:9) | 0.8515 | 0.8202 | 0.8356 |
+| 03_tkm_kobert_bc16_lr2e-5_wm10000 (03) | KoBERT | KoBERT | 512 | 16 | Imbalance(1:9) | 0.5424 | 0.0327 | 0.0617 |
 
 ### Test dataset performance
 | Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | Imbalance (04.01) | 0.6915 | 0.5602 | 0.6190 | 0.7766 |
+| 03_tkm_kobert_bc16_lr2e-5_wm10000 (03) | Imbalance (04.01) | 0.2000 | 0.0145 | 0.0271 | 0.5064 |
+
 
 ### Test dataset performance (check data drift)
 | Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | Imbalance (06.01) | 0.1286 | 0.6775 | 0.2161 | 0.8346 |
+| 03_tkm_kombert_bc16_lr2e-5_wm10000 (03) | Imbalance (06.01) | 0.0073 | 0.0059 | 0.0065 | 0.5022 |
