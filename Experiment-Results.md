@@ -32,6 +32,17 @@
 
 # Results & HPO(Hyperparameter Optimization)
 
+## Total model results
+| Experiments Name | Tokenize | Sent. Encoding | Dialg. Encoding | Test Accuracy | Test Precision | Test Recall | Test F1 | Test AUC |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 03_tkm_bilstm_lstm_md20_ms20_bc64_tr5 | Morpheme | BiLSTM | LSTM | 0.9784 | 0.9390 | 0.8335 | 0.8831 | 0.9816 | 0.9816 |
+| 03_tkb_bilstm_lstm_md20_ms20_bc64_tr5 | BPE | BiLSTM | LSTM | 0.9758 | 0.8941 | 0.8539 | 0.8736 | 0.9798 |
+| 03_tkj_cnn_md20_ms20_bc64_tr2 | Jamo |  | CNN | 0.9463 | 0.7429 | 0.6905 | 0.7157 | 0.9288 |
+| 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 | Morpheme |  | Transformer |  | 0.9239 | 0.7692 | 0.8395 |  |
+| 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 | BPE |  | Transformer |  | 0.8845 | 0.7354 | 0.8031 |  |
+| 03_tkm_mbert_bc16_lr2e-5_wm10000 | mBERT |  | mBERT |  | 0.8515 | 0.8202 | 0.8356 |  |
+| 03_tkm_kobert_bc16_lr2e-5_wm10000 | KoBERT |  | KoBERT |  |  |  |  |  |
+
 ## Token model
 
 ### Imbalance(1:9) dataset (Approach 2)
