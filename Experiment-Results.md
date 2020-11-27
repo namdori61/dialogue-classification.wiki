@@ -35,6 +35,13 @@
 
 # Results & HPO(Hyperparameter Optimization)
 
+## Analysis
+
+### BERT model anaysis
+- 목표: 각 BERT 모델 간의 성능 차이 이유? (특히, KoBERT가 성능이 낮은 이유)
+- 가설: KoBERT는 vocabulary 크기가 작아서 학습 데이터 토크나이징 이후 UNK 토큰 비율이 높은 것이 원인으로 판단됨.
+
+
 ## Total model results
 | Experiments Name | Tokenize | Sent. Encoding | Dialg. Encoding | Test Accuracy | Test Precision | Test Recall | Test F1 | Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
