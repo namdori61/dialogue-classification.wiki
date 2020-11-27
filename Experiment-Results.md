@@ -16,8 +16,8 @@
 - 수행:
   1. data drift 방지: 적극적인 사기 탐지 수행 이전 데이터로 실험 (3,4월 데이터를 다시 만들어서 실험)
   2. information loss 방지: 샘플링 할때 9:1 로 정상 클래스 information loss를 감소. HPO objective function 을 accuracy 에서 loss로 변경 (accuracy는 불균형 데이터셋에서 적절치 않은 metric)
-- 결과:
-- 원인 분석:
+- 결과:기존 1:1 비율에 비해서 pr, rc 성능이 좋아짐
+- 원인 분석: major class(정상 거래)의 information loss 감소. data drift는 없는 것으로 판단.
 
 # Check data drift
 | Experiments Name | Tokenize | Sent. Encoding | Dialg. Encoding | 04.01(1d) PR/RC | 04.07(7d) PR/RC | 04.14(14d) PR/RC | 04.30(30d) PR/RC | 06.01(60d) PR/RC |
