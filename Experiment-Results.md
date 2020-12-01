@@ -28,19 +28,12 @@
 | 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 | Morpheme |  | Transformer | 0.7881 / 0.4765 | 0.8071 / 0.4822 | 0.7981 / 0.5094 | 0.1106 / 0.3194 | 0.1994 / 0.5947 |
 | 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 | BPE |  | Transformer | 0.7056 / 0.4564 | 0.6459 / 0.3312 | 0.6424 / 0.3498 | 0.0447 / 0.1528 | 0.1485 / 0.5740 |
 | 03_tkm_mbert_bc16_lr2e-5_wm10000 | mBERT |  | mBERT | 0.6915 / 0.5602 | 0.6991 / 0.5629 | 0.6815 / 0.5978 | 0.0654 / 0.3472 | 0.1286 / 0.6775 |
-| 03_tkm_kobert_bc16_lr2e-5_wm10000 | KoBERT |  | KoBERT | 0.2000 / 0.0145 | 0.1456 / 0.0094 | 0.1354 / 0.0097 | 0.0152 / 0.0139 | 0.0073 / 0.0059 |
+| 03_tkm_kobert_bc16_lr2e-5_wm10000_fixed | KoBERT |  | KoBERT | 0.8021 / 0.5332 | 0.8021 / 0.5279 | 0.7675 / 0.5663 | 0.0982 / 0.3056 | 0.1952 / 0.6302 |
 | 03_tkm_kcbert_bc16_lr2e-5_wm10000 | KcBERT |  | KcBERT | 0.7606 / 0.5963 | 0.7681 / 0.5974 | 0.7543 / 0.6255 | 0.1140 / 0.4306 | 0.1718 / 0.7160 |
 
 
 
 # Results & HPO(Hyperparameter Optimization)
-
-## Analysis
-
-### BERT model anaysis
-- 목표: 각 BERT 모델 간의 성능 차이 이유? (특히, KoBERT가 성능이 낮은 이유)
-- 가설: KoBERT는 vocabulary 크기가 작아서 학습 데이터 토크나이징 이후 UNK 토큰 비율이 높은 것이 원인으로 판단됨.
-
 
 ## Total model results
 | Experiments Name | Best Trial | Tokenize | Sent. Encoding | Dialg. Encoding | Test Accuracy | Test Precision | Test Recall | Test F1 | Test AUC |
@@ -51,7 +44,7 @@
 | 03_tkm_tf_bc64_lr2e-5_wm10000_tr5 | 07 | Morpheme |  | Transformer | 0.9712 | 0.9239 | 0.7692 | 0.8395 | 0.9685 |
 | 03_tkb_tf_bc64_lr2e-5_wm10000_tr10 | 08 | BPE |  | Transformer | 0.9647 | 0.8845 | 0.7354 | 0.8031 | 0.8031 |
 | 03_tkm_mbert_bc16_lr2e-5_wm10000 |  | mBERT |  | mBERT | 0.9684 | 0.8515 | 0.8202 | 0.8356 | 0.9024 |
-| 03_tkm_kobert_bc16_lr2e-5_wm10000 |  | KoBERT |  | KoBERT | 0.9026 | 0.5424 | 0.0327 | 0.0617 | 0.5148 |
+| 03_tkm_kobert_bc16_lr2e-5_wm10000_fixed |  | KoBERT |  | KoBERT | 0.9729 | 0.9165 | 0.7957 | 0.8518 | 0.8939 |
 | 03_tkm_kcbert_bc16_lr2e-5_wm10000 |  | KcBERT |  | KcBERT | 0.9771 | 0.9103 | 0.8498 | 0.8790 | 0.9204 |
 
 
@@ -185,19 +178,19 @@
 | Experiments Name | Tokenize | Dialg. Encoding | Max Length | Batch Size | Testset | Test PR | Test RC | Test F1 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | BERT | BERT | 512 | 16 | Imbalance(1:9) | 0.8515 | 0.8202 | 0.8356 |
-| 03_tkm_kobert_bc16_lr2e-5_wm10000 (03) | KoBERT | KoBERT | 512 | 16 | Imbalance(1:9) | 0.5424 | 0.0327 | 0.0617 |
+| 03_tkm_kobert_bc16_lr2e-5_wm10000_fixed (03) | KoBERT | KoBERT | 512 | 16 | Imbalance(1:9) | 0.9165 | 0.7957 | 0.8518 |
 | 03_tkm_kcbert_bc16_lr2e-5_wm10000 (03) | KcBERT | KcBERT | 300 | 16 | Imbalance(1:9) | 0.9103 | 0.8498 | 0.8790 |
 
 ### Test dataset performance
 | Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | Imbalance (04.01) | 0.6915 | 0.5602 | 0.6190 | 0.7766 |
-| 03_tkm_kobert_bc16_lr2e-5_wm10000 (03) | Imbalance (04.01) | 0.2000 | 0.0145 | 0.0271 | 0.5064 |
+| 03_tkm_kobert_bc16_lr2e-5_wm10000_fixed (03) | Imbalance (04.01) | 0.8021 | 0.5332 | 0.6406 | 0.7647 |
 | 03_tkm_kcbert_bc16_lr2e-5_wm10000 (03) | Imbalance (04.01) | 0.7606 | 0.5963 | 0.6685 | 0.7955 |
 
 ### Test dataset performance (check data drift)
 | Experiments Name | Testset | Test Precision | Test Recall | Test F1| Test AUC |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 03_tkm_mbert_bc16_lr2e-5_wm10000 (03) | Imbalance (06.01) | 0.1286 | 0.6775 | 0.2161 | 0.8346 |
-| 03_tkm_kobert_bc16_lr2e-5_wm10000 (03) | Imbalance (06.01) | 0.0073 | 0.0059 | 0.0065 | 0.5022 |
+| 03_tkm_kobert_bc16_lr2e-5_wm10000_fixed (03) | Imbalance (06.01) | 0.1952 | 0.6302 | 0.2981 | 0.8127 |
 | 03_tkm_kcbert_bc16_lr2e-5_wm10000 (03) | Imbalance (06.01) | 0.1718 | 0.7160 | 0.2770 | 0.8548 |
